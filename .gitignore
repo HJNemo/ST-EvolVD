@@ -1,0 +1,22 @@
+# PyCharm and IDE config
+.idea/
+.vscode/
+*.iml
+
+# Python build and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments
+venv/
+.env
+.venv
+env/
+
+# Data and large files
+dataset/
+
+# System files
+.DS_Store

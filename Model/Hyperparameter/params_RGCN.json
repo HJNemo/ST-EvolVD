@@ -1,0 +1,6 @@
+{
+    "params": {
+        "hidden_channels": 256,
+        "dropout": 0.4
+    }
+}

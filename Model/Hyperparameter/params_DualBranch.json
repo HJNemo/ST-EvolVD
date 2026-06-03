@@ -1,0 +1,9 @@
+{
+    "params": {
+        "fusion_hidden_dim": 64,
+        "fusion_dropout": 0.3,
+        "batch_size": 64,
+        "weight_decay": 1e-05,
+        "lr": 0.001
+    }
+}
